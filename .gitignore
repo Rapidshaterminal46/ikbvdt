@@ -1,0 +1,21 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+legacy/
+.DS_Store
+**/.DS_Store
+.claude/
+.npm-cache/
+
+# Feedback screenshots and temp files (can show customer data)
+workers/**/*.jpg
+workers/**/*.png
+workers/**/*.webp
+workers/**/.shot.json
+
+# read-feedback.sh scratch output (untrusted feedback rows)
+workers/feedback/.rows.json
+
+# Salesforce CLI local state
+.sf/
+.sfdx/
