@@ -37,7 +37,7 @@
     "node-sql-parser": "^5.4.0",
     "radix-vue": "^1.9.17",
     "sql-formatter": "^15.0.2",
-    "tailwind-merge": "^3.5.0",
+    "tailwind-merge": "^3.7.3",
     "vue": "^3.3.11",
     "vue-codemirror": "^6.1.1",
     "vue-router": "^5.4.0",
